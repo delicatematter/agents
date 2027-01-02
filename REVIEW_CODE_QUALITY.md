@@ -2,11 +2,13 @@
 
 Review for maintainability, tech debt, weirdness.
 
-- Do interfaces make sense?
+- Do interfaces make sense? Are they productive, for ex: MCP endpoints?
 - Dead code, old references
 - Custom code where we have reusable functions or components
-- Logic that matches on text. Use constants and store state
-- Oversized functions. Split if it makes code more testable or readable
+- Logic that decides on text. Never match on text, use constants and store state. Match on a library's error text only if it has no better option
+- Free-form text from the server. It should only respond in constants and values, and the frontend doesn't parse text. Errors are OK to return as is
+- Oversized functions. Length alone is OK if it's warranted. Split if it makes code more testable or readable
+- Inconsistency. The same thing should be done the same way everywhere
 - Better names for structs, vars, etc.
 
 Most pressing first.

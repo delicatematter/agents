@@ -1,12 +1,12 @@
 # Bug review
 
-Find bugs in logic and concurrency, data losses, unwanted behavior.
+Test complex behaviors. Find bugs in logic and concurrency, data losses, unwanted behavior.
 
-- Only bugs that affect at least 10% of normal day-to-day use
+- Only bugs that affect at least 10% of normal day-to-day use, without people touching the disk or config by hand
 - No race-y edge cases, for ex: a person deletes a file while it's being moved
-- No guessing. Find non-deterministic behavior
+- No guessing. Find hacky, brittle, non-deterministic behavior and figure out how to make it deterministic
 
-Then judge each: realistic risk, or too cautious? Complexity is not worth it unless it's serious.
+Then judge each: realistic risk, or too cautious? Complexity is not worth it unless it's serious. Reasonable fixes only, that don't introduce more complexity.
 
 ## Findings
 
