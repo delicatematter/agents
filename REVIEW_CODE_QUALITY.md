@@ -1,6 +1,6 @@
 # Code quality review
 
-No prior context. Review for maintainability, tech debt, weirdness.
+Review for maintainability, tech debt, weirdness.
 
 - Do interfaces make sense?
 - Dead code, old references
@@ -10,3 +10,12 @@ No prior context. Review for maintainability, tech debt, weirdness.
 - Better names for structs, vars, etc.
 
 Most pressing first.
+
+## Findings
+
+Document each finding and give it a code, for ex: Q1. Be specific:
+
+- Lines of code
+- What they're doing and why
+- What we should do instead
+- How that is different

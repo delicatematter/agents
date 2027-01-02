@@ -1,6 +1,6 @@
 # Architecture review
 
-No prior context. Is this architecturally sound?
+Is this architecturally sound?
 
 - Approach, clean interfaces, usability, logic issues
 - Mistakes, complexity and errors this will cause
@@ -9,3 +9,12 @@ No prior context. Is this architecturally sound?
 - Exceptions that aren't justified
 
 Are we trying to be too smart? Find game-breaking issues now rather than later. Challenge me.
+
+## Findings
+
+Document each finding and give it a code, for ex: A1. Be specific:
+
+- Lines of code
+- What they're doing and why
+- What we should do instead
+- How that is different
