@@ -11,7 +11,7 @@ Then drop risks that are made up or not worth defending against. Explain defense
 
 ## Findings
 
-Document each finding and give it a code, for ex: S1. Be specific:
+Document each finding. Give it a code and a rating: High, Med or Low, for ex: S1 High. Prioritized, High first. Be specific:
 
 - Lines of code
 - What they're doing and why

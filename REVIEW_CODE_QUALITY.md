@@ -11,11 +11,9 @@ Review for maintainability, tech debt, weirdness.
 - Inconsistency. The same thing should be done the same way everywhere
 - Better names for structs, vars, etc.
 
-Most pressing first.
-
 ## Findings
 
-Document each finding and give it a code, for ex: Q1. Be specific:
+Document each finding. Give it a code and a rating: High, Med or Low, for ex: Q1 High. Prioritized, High first. Be specific:
 
 - Lines of code
 - What they're doing and why

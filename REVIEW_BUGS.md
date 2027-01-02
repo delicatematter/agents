@@ -10,7 +10,7 @@ Then judge each: realistic risk, or too cautious? Complexity is not worth it unl
 
 ## Findings
 
-Document each finding and give it a code, for ex: B1. Be specific:
+Document each finding. Give it a code and a rating: High, Med or Low, for ex: B1 High. Prioritized, High first. Be specific:
 
 - Lines of code
 - What they're doing and why

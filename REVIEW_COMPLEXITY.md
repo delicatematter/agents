@@ -14,7 +14,7 @@ What's the simpler way? Less precise is fine. If it's messier or more complex, t
 
 ## Findings
 
-Document each finding and give it a code, for ex: C1. Be specific:
+Document each finding. Give it a code and a rating: High, Med or Low, for ex: C1 High. Prioritized, High first. Be specific:
 
 - Lines of code
 - What they're doing and why

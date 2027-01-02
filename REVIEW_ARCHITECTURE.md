@@ -14,7 +14,7 @@ Are we trying to be too smart? It doesn't need to be perfect, but find game-brea
 
 ## Findings
 
-Document each finding and give it a code, for ex: A1. Be specific:
+Document each finding. Give it a code and a rating: High, Med or Low, for ex: A1 High. Prioritized, High first. Be specific:
 
 - Lines of code
 - What they're doing and why
