@@ -1,9 +1,9 @@
 # Security review
 
-Review this with no prior context. Do a security bug hunt, edge cases included. Look especially at file handling and at anything that comes from a public source.
+Review this with no prior context. Do a security bug hunt, edge cases included. Look especially at anything that comes from outside, for ex: uploaded files, archives, public feeds.
 
-- Can someone zip-bomb us? Can a malicious file take over, or write to paths we don't allow?
-- Look for questionable security choices, such as allowing HTTP requests to loopback from an outside link. Just stuff that would raise an eyebrow.
+- Can someone use a malicious input to take over or do something we don't allow? For ex: zip-bomb us, or write to paths outside our folders.
+- Look for questionable security choices, for ex: allowing HTTP requests to loopback from an outside link. Just stuff that would raise an eyebrow.
 - Check that all inputs are validated strictly, and early, not late.
 - No passwords, tokens or keys in logs. The solution has to hold for future changes too.
 
