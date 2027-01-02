@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="The server receives an upload in parts. A file over the limit is refused and nothing is stored. A file that fails the virus scan is refused and its parts are deleted. A file that passes both checks goes to storage.">
+<style>
+.b{fill:none;stroke:#24292f;stroke-width:1}
+.z{fill:none;stroke:#57606a;stroke-width:1}
+.l{fill:none;stroke:#24292f;stroke-width:1}
+.l.g{stroke:#1a7f37;stroke-width:1.5}
+.l.r{stroke:#cf222e;stroke-width:1.5;stroke-dasharray:5 3}
+.l.rs{stroke:#cf222e;stroke-width:1.5}
+text{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.n{font-size:13px;fill:#24292f}
+.t{font-size:11px;fill:#57606a}
+</style>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1L9,5L0,9z" fill="#24292f"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1L9,5L0,9z" fill="#1a7f37"/></marker>
+</defs>
+<rect x="20" y="20" width="430" height="285" rx="2" class="z"/>
+<text x="32" y="39" class="n">server</text>
+<text x="438" y="39" class="t" text-anchor="end">one upload</text>
+<rect x="45" y="60" width="180" height="48" rx="2" class="b"/>
+<text x="135" y="79.5" class="n" text-anchor="middle">receive</text>
+<text x="135" y="95.5" class="t" text-anchor="middle">parts of 8 MB</text>
+<path d="M135,110V147" class="l" marker-end="url(#a)"/>
+<rect x="45" y="150" width="180" height="48" rx="2" class="b"/>
+<text x="135" y="169.5" class="n" text-anchor="middle">size allowed?</text>
+<text x="135" y="185.5" class="t" text-anchor="middle">at most 2 GB</text>
+<path d="M227,174H286" class="l r"/>
+<path d="M286,166V182" class="l rs"/>
+<rect x="290" y="150" width="135" height="48" rx="2" class="b"/>
+<text x="357.5" y="169.5" class="n" text-anchor="middle">refuse</text>
+<text x="357.5" y="185.5" class="t" text-anchor="middle">store nothing</text>
+<path d="M135,200V237" class="l g" marker-end="url(#g)"/>
+<rect x="45" y="240" width="180" height="48" rx="2" class="b"/>
+<text x="135" y="259.5" class="n" text-anchor="middle">scan clean?</text>
+<text x="135" y="275.5" class="t" text-anchor="middle">the whole file</text>
+<path d="M227,264H286" class="l r"/>
+<path d="M286,256V272" class="l rs"/>
+<rect x="290" y="240" width="135" height="48" rx="2" class="b"/>
+<text x="357.5" y="259.5" class="n" text-anchor="middle">refuse</text>
+<text x="357.5" y="275.5" class="t" text-anchor="middle">delete the parts</text>
+<path d="M135,290V329" class="l g" marker-end="url(#g)"/>
+<rect x="45" y="332" width="380" height="48" rx="2" class="b"/>
+<text x="235" y="351.5" class="n" text-anchor="middle">storage</text>
+<text x="235" y="367.5" class="t" text-anchor="middle">the file, under its hash</text>
+<path d="M480,345H515" class="l g"/>
+<text x="523" y="349" class="t">passed</text>
+<path d="M480,367H515" class="l r"/>
+<text x="523" y="371" class="t">refused</text>
+</svg>
