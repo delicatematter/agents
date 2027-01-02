@@ -1,12 +1,10 @@
 # Security review
 
-Review this with no prior context. Do a security bug hunt, edge cases included. Look especially at anything that comes from outside, for ex: uploaded files, archives, public feeds.
+No prior context. Serious issues only.
 
-- Can someone use a malicious input to take over or do something we don't allow? For ex: zip-bomb us, or write to paths outside our folders.
-- Look for questionable security choices, for ex: allowing HTTP requests to loopback from an outside link. Just stuff that would raise an eyebrow.
-- Check that all inputs are validated strictly, and early, not late.
-- No passwords, tokens or keys in logs. The solution has to hold for future changes too.
+- Malicious input, for ex: zip bombs, writes to paths we don't allow
+- Questionable choices that would raise an eyebrow, for ex: HTTP requests to loopback
+- Inputs not validated strictly and early
+- Passwords, tokens or keys in logs
 
-Then review which risks are made up, not realistic or not worth defending against. Explain how a defense will not impede regular use. We should not fall back so hard that the product is broken for a full day.
-
-Serious issues only. Raise them privately first, I want to verify before fixing.
+Then drop risks that are made up or not worth defending against. Defenses can't impede regular use. I want to verify before fixing.
